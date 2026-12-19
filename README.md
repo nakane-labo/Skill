@@ -1,66 +1,70 @@
-# Skill（Claude デスクトップ用スキル集）
+# 中根ラボのスキル集（Claude デスクトップ用）
 
-[nakane-labo](https://github.com/nakane-labo) から配布する、**Claude デスクトップ**向けスキルのカタログです。ゼミでは Cursor や Claude Code ではなく、Claude デスクトップに入れて使ってください。
+このページは、ゼミで使うスキルの入れ方と選び方をまとめた案内です。  
+スキルは **Claude デスクトップ** に入れて使います。Cursor や Claude Code には入れません。
 
-このリポジトリにはスキルが5つ入っています。GitHub の **Code → Download ZIP**（リポジトリ全体）は使わないでください。Claude デスクトップは **スキル1つ分の ZIP** をアップロードする前提です。下の個別 ZIP を1つだけ取って、解凍せずにアップロードします。
+## 最初に守ること
 
-## 収録スキル
+1. GitHub の **Code → Download ZIP**（リポジトリ全体）は使わない。
+2. 下の表から、**使うスキルの ZIP を1つだけ**取る。
+3. ZIP は **解凍しない**。そのまま Claude デスクトップに上げる。
 
-| フォルダ | 用途 | 個別 ZIP |
-|----------|------|----------|
-| [`academic-research-skills-nakanelabo/`](academic-research-skills-nakanelabo/) | 研究〜論文執筆・査読の学術スキルバンドル（中根ラボ版） | [academic-research-skills-nakanelabo.zip](https://github.com/nakane-labo/Skill/releases/latest/download/academic-research-skills-nakanelabo.zip) |
-| [`paper-kodoku-prep/`](paper-kodoku-prep/) | 論文購読（輪読・抄読・ジャーナルクラブ）の対話型準備ガイド | [paper-kodoku-prep.zip](https://github.com/nakane-labo/Skill/releases/latest/download/paper-kodoku-prep.zip) |
-| [`booksection-rindoku-prep/`](booksection-rindoku-prep/) | 本の輪読（章担当発表・テキスト講読）の対話型準備ガイド | [booksection-rindoku-prep.zip](https://github.com/nakane-labo/Skill/releases/latest/download/booksection-rindoku-prep.zip) |
-| [`lecture-reaction-sheet/`](lecture-reaction-sheet/) | 講義感想シート（リアクションペーパー）の対話型作成ガイド | [lecture-reaction-sheet.zip](https://github.com/nakane-labo/Skill/releases/latest/download/lecture-reaction-sheet.zip) |
-| [`meta-sotsuron/`](meta-sotsuron/) | 卒論（論文3本の比較・簡易メタアナリシス）の対話型作成ガイド | [meta-sotsuron.zip](https://github.com/nakane-labo/Skill/releases/latest/download/meta-sotsuron.zip) |
+Claude デスクトップは、スキル1つ分の ZIP を受け取る前提です。複数のスキルが入った ZIP は失敗します。
 
-### 購読準備スキルの使い分け
+## どのスキルを使うか
 
-| 渡すもの | 使うスキル |
-|----------|-----------|
-| 雑誌論文・学会論文（PDF 1本） | [`paper-kodoku-prep`](paper-kodoku-prep/) |
-| 書籍・テキストの **1章分** | [`booksection-rindoku-prep`](booksection-rindoku-prep/) |
+| やりたいこと | 使うスキル | 個別 ZIP |
+|---|---|---|
+| 論文1本を読んで、ゼミで発表する準備 | [`paper-kodoku-prep`](paper-kodoku-prep/) | [paper-kodoku-prep.zip](https://github.com/nakane-labo/Skill/releases/latest/download/paper-kodoku-prep.zip) |
+| 本の1章を読んで、輪読の発表準備。聞く側の準備も | [`booksection-rindoku-prep`](booksection-rindoku-prep/) | [booksection-rindoku-prep.zip](https://github.com/nakane-labo/Skill/releases/latest/download/booksection-rindoku-prep.zip) |
+| 講義の感想シートを、自分の言葉で書く | [`lecture-reaction-sheet`](lecture-reaction-sheet/) | [lecture-reaction-sheet.zip](https://github.com/nakane-labo/Skill/releases/latest/download/lecture-reaction-sheet.zip) |
+| 論文3本を比べて卒論を書く | [`meta-sotsuron`](meta-sotsuron/) | [meta-sotsuron.zip](https://github.com/nakane-labo/Skill/releases/latest/download/meta-sotsuron.zip) |
+| 研究・論文執筆・査読の進め方 | [`academic-research-skills-nakanelabo`](academic-research-skills-nakanelabo/) | [academic-research-skills-nakanelabo.zip](https://github.com/nakane-labo/Skill/releases/latest/download/academic-research-skills-nakanelabo.zip) |
 
-### 購読準備スキルの主な機能（2026年7月版）
+迷ったときの目安：
 
-両スキルとも、AI に要約だけもらって終わりにしない **対話型の精読ガイド** です。
+- 雑誌や学会の **論文 PDF が1本** → `paper-kodoku-prep`
+- 書籍やテキストの **第○章** → `booksection-rindoku-prep`
+- 論集の章でも、本の一部として渡されたら `booksection-rindoku-prep`
 
-- **STEP 0〜7 を1ステップずつ**進める（要約を先に全部出さない）
-- **本文に戻らないと答えられない選択式クイズ**（A/B/C/D）を中心に出題
-- **進捗メモ**で中断・再開（別日に「続きから」で再開可能）
-- **発表用スライド（.pptx）**まで仕上げ、説明できるか最終確認
-- **1〜2回生向けの組み立て選択肢方式**（自由記述で詰まったときの補助）
+## 購読準備の2スキルでできること
 
-| 機能 | paper-kodoku-prep | booksection-rindoku-prep |
-|------|-------------------|--------------------------|
-| 対象 | 論文1本（量的・質的・レビュー・英語） | 本の1章（M/E/T/K タイプ） |
-| 所要時間 | 1〜2時間 | 担当1〜2時間／聞き手15〜30分 |
-| 固有機能 | 英語論文モード、論文タイプ別（A/B/C/D） | 聞き手モード、章間参照、目次マップ |
-| 詳細 | [`paper-kodoku-prep/README.md`](paper-kodoku-prep/README.md) | [`booksection-rindoku-prep/README.md`](booksection-rindoku-prep/README.md) |
+`paper-kodoku-prep` と `booksection-rindoku-prep` は、AI に要約だけもらって終わらないためのガイドです。
 
-### 講義感想シート作成スキル（lecture-reaction-sheet）
+共通の進め方：
 
-大学の講義の感想シート（リアクションペーパー）を、学生が講義を十分理解し自分の言葉で書けるようになるまで対話的にガイドします。講義資料（必須・音声/動画は任意）をもとに、理解度クイズ→日常体験との接続→他講義・社会学的概念との接続を経てから、学生自身が感想を書き上げます。**完成した感想シートを安易に渡さない**ことを最優先するスキルです。詳細は [`lecture-reaction-sheet/README.md`](lecture-reaction-sheet/README.md) を参照。
+- 要約やスライドは、対話の前には出さない
+- STEP 0〜7 を **1ステップずつ** 進める
+- 本文や図表に戻らないと答えられない選択式クイズを出す
+- 途中で止めたら **進捗メモ** を出し、別の日に「続きから」で再開できる
+- 最後に発表用スライド（.pptx）を作り、自分で説明できるか確認する
+- 最後に「あなたの名前で発表するので、理解できていない言葉は載せられない」と聞かれる
+- 「要約だけ」「スライドだけ」と言われても完成品は渡さず、**短い版**（目安30分）の対話から始める
+- 1〜2回生が自由記述で詰まったときは、語句の断片から自分で組み立てる補助をする
 
-### 卒論メタアナリシス・ナビ（meta-sotsuron）
+| | 論文の購読準備 | 本の輪読準備 |
+|---|---|---|
+| 対象 | 論文1本（量的・質的・混合・レビュー／理論・英語） | 本の1章（モノグラフ／論集／理論書・古典／教科書） |
+| 時間の目安 | 通常1〜2時間、短い版は約30分 | 担当は通常1〜2時間、短い版は約30分。聞く側は15〜30分 |
+| このスキルだけの機能 | 英語論文モード、論文タイプ別の問い | 聞き手モード、章と章のつながり、目次マップ |
+| 詳しい説明 | [paper-kodoku-prep/README.md](paper-kodoku-prep/README.md) | [booksection-rindoku-prep/README.md](booksection-rindoku-prep/README.md) |
 
-卒業論文を「従属変数が同じ論文3本の比較」で書く学部4回生以上の学生を、対話でガイドします。春学期から1年かけるルートと、秋学期だけで仕上げるルートがあり、5専攻ごとに先生が用意したテーマと候補論文から選ぶこともできます。問いの設定、文献の検索と選定、抽出シート、比較表、考察の組み立てまでは学生が判断し、最後に執筆指示書をもとに AI が10000字以上の IMRAD 形式の卒論を Word で文章化して、学生がチェックします。詳細は [`meta-sotsuron/README.md`](meta-sotsuron/README.md) を参照。
+聞き手モードでも、完成した要約や質問リストは先に渡しません。質問は学生が1つずつ作ります。
 
 ## Claude デスクトップへの入れ方
-
-ZIP の中は `paper-kodoku-prep/SKILL.md` のように、**スキル名フォルダが入った状態**になっています。解凍して中身だけを再圧縮すると失敗するので、**ダウンロードした ZIP をそのまま**アップロードしてください。
 
 ### 1. 準備
 
 1. Claude デスクトップを開く
-2. **Settings → Capabilities** で **Code execution and file creation** をオンにする
-3. 左の **Customize → Skills** が開けることを確認する（見えないときは上のスイッチがオフです）
+2. **Settings → Capabilities** で **Code execution and file creation** をオンにする  
+   スキルを動かすのに必要です。オフだとスキルが使えません。スライドの .pptx を作るときにも使います。
+3. 左の **Customize → Skills** が開けることを確認する（見えないときは、手順2の設定がオフです）
 
 公式の手順は [Use skills in Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude) です。
 
-### 2. 使うスキルの ZIP だけ取る
+### 2. ZIP を取る
 
-上の表の「個別 ZIP」をクリックします。リポジトリ全体（`Skill-main.zip`）は入れないでください。
+上の表の「個別 ZIP」をクリックします。ファイル名は `paper-kodoku-prep.zip` のように、スキル名1つです。
 
 ### 3. アップロードする
 
@@ -69,11 +73,27 @@ ZIP の中は `paper-kodoku-prep/SKILL.md` のように、**スキル名フォ�
 3. ダウンロードした ZIP を選ぶ（解凍しない）
 4. 一覧に出たらスイッチをオンにする
 
-### 4. 動作確認
+ZIP の中は `paper-kodoku-prep/SKILL.md` のように、スキル名のフォルダが入っています。解凍して中身だけを再圧縮すると失敗します。
 
-新しいチャットを開き、論文 PDF・章の PDF・講義資料などを添付して、例えば「購読の準備をしたい」「感想シートを書きたい」「卒論をメタアナリシスで書きたい」と頼む。スキルが使われないときは、Customize → Skills でオンになっているか確認する。
+### 4. 使ってみる
 
-## 旧名
+新しいチャットを開き、論文 PDF や章の PDF を添付して、例えば次のように頼みます。
 
-- `ronbun-kodoku-prep` は **`paper-kodoku-prep`** に改名済みです
-- 学術スキルは `academic-research-skills-nakanelabo/` を使ってください
+- 「この論文の購読の準備をしたい」
+- 「第3章の輪読準備をしたい」
+- 「感想シートを書きたい」
+- 「卒論をメタアナリシスで書きたい」
+
+スキルが動かないときは、Customize → Skills でオンになっているかを見てください。
+
+## ほかのスキル
+
+- **感想シート**（`lecture-reaction-sheet`）：講義資料をもとに、理解できたかを確認してから、学生自身が感想を書きます。完成した感想文は安易に渡しません。詳しくは [lecture-reaction-sheet/README.md](lecture-reaction-sheet/README.md)。
+- **卒論ナビ**（`meta-sotsuron`）：従属変数が同じ論文3本を比べる卒論を、問いの設定から Word 原稿の確認まで案内します。詳しくは [meta-sotsuron/README.md](meta-sotsuron/README.md)。
+- **学術スキル**（`academic-research-skills-nakanelabo`）：調査、執筆、査読、一連の研究の進め方をまとめたセットです。
+
+## 管理者向け
+
+- 購読準備の2スキルの版は 2026-12-19。正本はこの GitHub リポジトリです。
+- 学生に配る ZIP は、このリポジトリの内容で作り直したものだけを使います。
+- 旧名：`ronbun-kodoku-prep` は `paper-kodoku-prep`。学術スキルの旧リポジトリは `academic-research-skills-nakanelabo` で、内容は本リポジトリに統合済みです。
